@@ -1,2 +1,2 @@
-# Python_Assignement
+# Python_Assignment
 Python Programming Assignment
